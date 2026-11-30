@@ -6,6 +6,18 @@
     <description>OneFrame updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.4</title>
+      <pubDate>Mon, 30 Nov 2026 13:12:07 GMT</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>What’s new</h3>
+<ul>
+<li>Captures exclude OneFrame windows (thumbnails, toasts, panels</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/0x2609/oneframe-site/releases/download/v1.0.4-106/OneFrame-1.0.4-106.zip" sparkle:edSignature="tyhkHtCda8Wiz+kX8PJNajW1Vm6lWTkiHrNDxGXxETAsZf1sM3ZX5rtEX7+qIU1Kw7STw6XJVQRkv/BK6gsBAQ==" length="5554301" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.0.3</title>
       <pubDate>Thu, 26 Nov 2026 09:45:48 GMT</pubDate>
       <sparkle:version>105</sparkle:version>
