@@ -6,6 +6,23 @@
     <description>OneFrame updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.6</title>
+      <pubDate>Tue, 29 Dec 2026 12:44:22 GMT</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>What’s new</h3>
+<ul>
+<li>Share… on a thumbnail works again (AirDrop, Messages, Mail and more)</li>
+<li>GIF export is much faster and shows progress while saving</li>
+<li>Cloud: the 3 Days link option works again; more reliable uploads for all durations</li>
+<li>Keystrokes in recordings: a new key replaces the previous one right away</li>
+<li>One clean look for all notifications and statuses — white text with a soft shadow</li>
+<li>Stability fixes and clearer messages when saving fails</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/0x2609/oneframe-site/releases/download/v1.0.6-108/OneFrame-1.0.6-108.zip" sparkle:edSignature="OWrbURDQLq1Efoy/wVPJqg5lakueukvL2/izcNX9dyeQpuli1oUaeDLh4iXMJD47bo/9kdIb9Eah8+ZuAF6dBQ==" length="5682648" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.0.5</title>
       <pubDate>Mon, 30 Nov 2026 14:29:20 GMT</pubDate>
       <sparkle:version>107</sparkle:version>
