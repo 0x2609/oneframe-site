@@ -119,10 +119,6 @@ details p{color:var(--muted);margin:12px 0 0}
 /* opening the beta */
 details ol{color:var(--muted);margin:12px 0 0;padding-left:1.4em;display:grid;gap:10px}
 details ol b{color:var(--fg);font-weight:600}
-.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;max-width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:6px 6px 6px 12px}
-.cmd code{font:500 14px/1.4 var(--mono);color:var(--fg);flex:1;min-width:0;overflow-x:auto;white-space:nowrap}
-.cmd button{flex:none;font:600 13px/1 var(--body);padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
-.cmd button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 
 footer{border-top:1px solid var(--line);padding-block:32px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </style>
@@ -242,9 +238,7 @@ footer{border-top:1px solid var(--line);padding-block:32px;color:var(--muted);fo
     <details id="opening"><summary>Opening the beta</summary>
       <ol>
         <li>Drag <b>OneFrame</b> to <b>Applications</b>.</li>
-        <li>If macOS says it can’t verify the developer: <b>System Settings → Privacy &amp; Security → Open Anyway</b>.</li>
-        <li>If it says the app is damaged, run in Terminal:
-          <div class="cmd"><code id="xattr-cmd">xattr -cr /Applications/OneFrame.app</code><button type="button" data-copy="xattr-cmd">Copy</button></div></li>
+        <li>Open it from Applications and confirm <b>Open</b>.</li>
         <li>Allow <b>Screen Recording</b> when asked, then reopen OneFrame.</li>
       </ol>
     </details>
@@ -257,14 +251,6 @@ footer{border-top:1px solid var(--line);padding-block:32px;color:var(--muted);fo
 </section>
 
 <script>
-document.querySelectorAll('[data-copy]').forEach(function(b){
-  b.addEventListener('click',function(){
-    var t=document.getElementById(b.dataset.copy).textContent;
-    function done(ok){b.textContent=ok?'Copied':'Select & copy';setTimeout(function(){b.textContent='Copy'},1600)}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(false)})}
-    else{var r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}done(ok)}
-  });
-});
 if(location.hash==='#opening'){var d=document.getElementById('opening');if(d)d.open=true}
 document.querySelectorAll('a[href="#opening"]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('opening').open=true})});
 </script>
